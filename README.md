@@ -23,7 +23,7 @@ October: 23 hour 0 min
 
 November: 17 hour 0 min
 
-December: 2 hour 30 min
+December: 3 hour 30 min
 
  
 
@@ -778,13 +778,12 @@ Add syracuse natural healing to the bottom of the email template, also put gh an
 11/19
 For next week:
 Make the cell phone view text match the desktop view, so the video shows
-For burgundy section make the bullet points be in a carousel with pictures that match, desktop paragraphs in left column, carousel in right column, cell phone view stacked, just images not videos
+
 Change the newsletter to 4 Element Holistic E-Zine everywhere
 Look into divider and gradients in divi, for the homepage to soften the transitions
 Make the padding be the same size as the burgundy section
 In cell phone view , turn it burgundy, fix the padding 
-Try it: put black color in the right and left sides of 3 homepage sections and either take a picture or email him to look at it.  Try a few other colors also 
-For book section, make the size of the picture match up to the size of the text, on bigger screens it gets taller desktop only
+
 
 Do any of theses sound like you put the first paragraph under it in an accordion with a read more that links to the page
 
