@@ -23,6 +23,8 @@ October: 23 hour 0 min
 
 November: 17 hour 0 min
 
+December: 20 min
+
  
 
 
@@ -794,7 +796,7 @@ Personal spiritual growth, add an image of one of the oracle cards into a column
 For freebies page, link to it on first panel , make the page with what he sent on email, make a showcase with why to join, also add a join here at the top and the bottom growingholistically.com/freebies 
 Fix the video titles and the thumbnails using the search function, do that tomorrow
 
-
+- community choir ad
 
 Change the titles of the videos in the showcases,  so they look better
 -> use the search function on vimeo
