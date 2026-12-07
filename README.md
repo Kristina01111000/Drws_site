@@ -23,7 +23,7 @@ October: 23 hour 0 min
 
 November: 17 hour 0 min
 
-December: 5 hour 45 min
+December: 6 hour 0 min
 
  
 
