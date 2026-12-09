@@ -19,11 +19,11 @@ August: 17 hour 30 min -> received
 
 September: 20 hour 30 min -> received
 
-October: 23 hour 0 min
+October: 23 hour 0 min -> sent
 
-November: 17 hour 0 min
+November: 17 hour 0 min -> sent
 
-December: 6 hour 0 min
+December: 6 hour 15 min
 
  
 
@@ -801,8 +801,7 @@ Homepage updates
 He wants the site to be lighter, have more gradients, make it look like https://howard-frontend-stage.devdesignbuild.com/ , have the colors covered by the transparent thing to make it lighter, gradients, and rounded corners, and add transitions between the sections
 Copy the phone app picture to put it on the site
 Burgundy section switch back to the bullet points
-Element section arrows hard to see, try to bring them closer to the image
-Make top looking for a doctor lighter, not the same and the header
+
 Elements section switch to dark green
 Accordion, try to put the plus after the last word, make rounded edges, white background
 Four element approach make background lighter
