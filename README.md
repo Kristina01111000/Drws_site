@@ -23,7 +23,7 @@ October: 23 hour 0 min -> sent
 
 November: 17 hour 0 min -> sent
 
-December: 8 hour 0 min
+December: 9 hour 0 min
 
  
 
@@ -801,9 +801,6 @@ Homepage updates
 
 Copy the phone app picture to put it on the site
 
-Accordion, try to put the plus after the last word, make rounded edges, white background
-
-Add the meditations to the site, specifically the fire one listen to both and see if they are good, maybe putting the fire one into the newsletter
 Meditation to bridge anger passion and the 4 elements fire
 Code is just “choir” —-- I can set it so the billing cycle starts after a certain number of days, so i set it to 60
 
@@ -814,5 +811,4 @@ https://growingholistically.com/freebies/ make the buttons closer to the text be
 
 https://syracusenaturalhealing.com/podcasts-with-dr-w/ move the living in balance podcast to one above the bottom
 
-Remove the hot links that go to their sites, put podcast at the end
 Fix podcast page on both sites
