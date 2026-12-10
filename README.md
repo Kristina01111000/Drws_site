@@ -23,7 +23,7 @@ October: 23 hour 0 min -> sent
 
 November: 17 hour 0 min -> sent
 
-December: 6 hour 15 min
+December: 8 hour 0 min
 
  
 
@@ -798,28 +798,21 @@ Change the titles of the videos in the showcases,  so they look better
 12/3
 For next week:
 Homepage updates
-He wants the site to be lighter, have more gradients, make it look like https://howard-frontend-stage.devdesignbuild.com/ , have the colors covered by the transparent thing to make it lighter, gradients, and rounded corners, and add transitions between the sections
-Copy the phone app picture to put it on the site
-Burgundy section switch back to the bullet points
 
-Elements section switch to dark green
+Copy the phone app picture to put it on the site
+
 Accordion, try to put the plus after the last word, make rounded edges, white background
-Four element approach make background lighter
-Yoga light green gradient background
-Coaching much lighter background
-Personal growth switch back to the single column, no image
+
 Add the meditations to the site, specifically the fire one listen to both and see if they are good, maybe putting the fire one into the newsletter
 Meditation to bridge anger passion and the 4 elements fire
-Look at bigstockphoto and download more images before it closes
 Code is just “choir” —-- I can set it so the billing cycle starts after a certain number of days, so i set it to 60
-Check on stripe connection
+
 Make a new template because we need to link all the sites at the bottom, 
 Switch all of the showcases to gallery, add the descriptions 
 Add a short grey line between all the gallery videos and the description of the previous video
 https://growingholistically.com/freebies/ make the buttons closer to the text below them, make the button partially transparent to soften up the colors, make the buttons smaller, add more space between them, add a sentence at the top saying “here are some free things you can try”, take step out, just the numbers
-https://syracusenaturalhealing.com/ make the “make an appointment online” heading hot, delete the easiest way section
-make the ‘watch dr w on podcasts’ smaller, make it left justified, make it the same size as make an appointment
+
 https://syracusenaturalhealing.com/podcasts-with-dr-w/ move the living in balance podcast to one above the bottom
-Look at the podcasts and link to youtube if it is possible, instead of their site
+
 Remove the hot links that go to their sites, put podcast at the end
 Fix podcast page on both sites
