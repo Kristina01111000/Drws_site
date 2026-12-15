@@ -838,3 +838,4 @@ Fix community menu make it look better, switch it to community board instead of 
 For podcast pages, linked to youtube, removed links to their sites, can i just delete the ones that aren’t very good? Specifically snack a little talk a little it was your first one and also the hosts aren’t very good
 Make all of the showcases galleries matching https://growingholistically.com/shoulders-arms-hands/ -> then match the other galleries to this one
 - look into learndash "updates"
+- look into what sydney is doing for the courses
