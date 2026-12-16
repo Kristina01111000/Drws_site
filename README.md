@@ -23,7 +23,7 @@ October: 23 hour 0 min -> sent
 
 November: 17 hour 0 min -> sent
 
-December: 11 hour 0 min
+December: 11 hour 40 min
 
  
 
