@@ -23,7 +23,7 @@ October: 23 hour 0 min -> sent
 
 November: 17 hour 0 min -> sent
 
-December: 10 hour 20 min
+December: 10 hour 40 min
 
  
 
@@ -832,8 +832,7 @@ For element images make the arrows even closer, change background color beige im
 Try the canvas portal for the divi toggles
 https://growingholistically.com/member-resources-toggle/ , make it 2 columns , put some text on top, have a toggle section for more, then the read more → he likes the yoga and you toggle make them like that, put a paragraph on top of the toggles, 
 Do the same thing for the freebies page https://growingholistically.com/freebies/
-https://growingholistically.com/guided-journeys/ change name to guided meditations
-remove the journeys everywhere
+
 Fix community menu make it look better, switch it to community board instead of menu
 For podcast pages, linked to youtube, removed links to their sites, can i just delete the ones that aren’t very good? Specifically snack a little talk a little it was your first one and also the hosts aren’t very good
 Make all of the showcases galleries matching https://growingholistically.com/shoulders-arms-hands/ -> then match the other galleries to this one
