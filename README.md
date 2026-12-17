@@ -23,7 +23,7 @@ October: 23 hour 0 min -> sent
 
 November: 17 hour 0 min -> sent
 
-December: 12 hour 40 min
+December: 14 hour 20 min
 
  
 
@@ -831,3 +831,32 @@ For podcast pages, linked to youtube, removed links to their sites, can i just d
 Make all of the showcases galleries matching https://growingholistically.com/shoulders-arms-hands/ -> then match the other galleries to this one
 - look into learndash "updates"
 - look into what sydney is doing for the courses
+
+
+12/17
+For next week:
+Fix community menu make it look better, switch it to community board instead of menu, look like choice for memberresources
+https://growingholistically.com/member-resources-toggle/
+This page will replace the dropdown in the header 
+Two columns
+Title above
+small amount of text above the toggle, try 1 - 3 sentences
+Then the toggle
+Once the format is confirmed I will make the community menu and the freebies page look the same
+See if i can make the two column toggle extend when clicked on into one column
+Add the other videos to the toggle like the yoga videos toggle
+Add a paragraph for the guided meditations
+Put the community menu links in the toggle
+Homepage edits
+Like the padding in the pinkish one, fix the others to match
+Try to get the ready to join button to start at the bottom of the pink
+Move the button to the right
+Add a divider between yoga and coaching
+Yoga move developed by dr w up closer to the logo
+Get a different background for spiritual growth
+Make a documentary panel 
+https://growingholistically.com/guided-journeys/ change journeys to meditations
+Footer try white font, otherwise change the color
+Add some callouts to the front page
+https://growingholistically.com/neck-throat-tmj-teeth-thyroid-and-voice-box-too/ remove teeth
+For the galleries  add jump lists to the top of the page
