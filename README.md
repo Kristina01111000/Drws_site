@@ -23,7 +23,7 @@ October: 23 hour 0 min -> sent
 
 November: 17 hour 0 min -> sent
 
-December: 11 hour 40 min
+December: 12 hour 40 min
 
  
 
@@ -817,14 +817,10 @@ Fix podcast page on both sites
 12/10
 For next week:
 Make podcast page on syrnat match gh
-Match galleries to https://growingholistically.com/shoulders-arms-hands/ 
-Talk about the the issue with stripe that needs to be fixed
-They did an update that changed the way the publishable keys connect so we need to do that
-https://growingholistically.com/wp-admin/admin.php?page=pmpro-paymentsettings&edit_gateway=stripe#pmpro_stripe_connection_test click on the connect with stripe button, we need a new publishable key, and possibly restricted key-> email him
+
 
 Add october pdf to the site, its not on constant contact, get it from sydney/ dr w, maybe
 
-Make all of the sides white in cell phone view
 Put an excerpt of the book into a toggle in that section
 Try the canvas portal for the divi toggles
 https://growingholistically.com/member-resources-toggle/ , make it 2 columns , put some text on top, have a toggle section for more, then the read more → he likes the yoga and you toggle make them like that, put a paragraph on top of the toggles, 
