@@ -860,3 +860,7 @@ Footer try white font, otherwise change the color
 Add some callouts to the front page
 https://growingholistically.com/neck-throat-tmj-teeth-thyroid-and-voice-box-too/ remove teeth
 For the galleries  add jump lists to the top of the page
+
+ check the new showcases on vimeo
+
+
