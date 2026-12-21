@@ -19,9 +19,9 @@ August: 17 hour 30 min -> received
 
 September: 20 hour 30 min -> received
 
-October: 23 hour 0 min -> sent
+October: 23 hour 0 min -> received
 
-November: 17 hour 0 min -> sent
+November: 17 hour 0 min -> received
 
 December: 14 hour 20 min
 
