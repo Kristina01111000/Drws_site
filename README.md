@@ -23,7 +23,7 @@ October: 23 hour 0 min -> received
 
 November: 17 hour 0 min -> received
 
-December: 14 hour 20 min
+December: 15 hour 30 min
 
  
 
@@ -836,17 +836,7 @@ Make all of the showcases galleries matching https://growingholistically.com/sho
 12/17
 For next week:
 Fix community menu make it look better, switch it to community board instead of menu, look like choice for memberresources
-https://growingholistically.com/member-resources-toggle/
-This page will replace the dropdown in the header 
-Two columns
-Title above
-small amount of text above the toggle, try 1 - 3 sentences
-Then the toggle
-Once the format is confirmed I will make the community menu and the freebies page look the same
-See if i can make the two column toggle extend when clicked on into one column
-Add the other videos to the toggle like the yoga videos toggle
-Add a paragraph for the guided meditations
-Put the community menu links in the toggle
+
 Homepage edits
 Like the padding in the pinkish one, fix the others to match
 Try to get the ready to join button to start at the bottom of the pink
