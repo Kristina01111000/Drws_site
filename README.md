@@ -23,7 +23,7 @@ October: 23 hour 0 min -> received
 
 November: 17 hour 0 min -> received
 
-December: 17 hour 0 min
+December: 17 hour 30 min
 
  
 
@@ -843,8 +843,7 @@ Try to get the ready to join button to start at the bottom of the pink
 Move the button to the right
 Add a divider between yoga and coaching
 Yoga move developed by dr w up closer to the logo
-Get a different background for spiritual growth
-Make a documentary panel 
+
 https://growingholistically.com/guided-journeys/ change journeys to meditations
 Footer try white font, otherwise change the color
 Add some callouts to the front page
