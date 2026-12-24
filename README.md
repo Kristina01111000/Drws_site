@@ -23,7 +23,7 @@ October: 23 hour 0 min -> received
 
 November: 17 hour 0 min -> received
 
-December: 17 hour 30 min
+December: 18 hour 20 min
 
  
 
@@ -853,3 +853,25 @@ For the galleries  add jump lists to the top of the page
  check the new showcases on vimeo
 
 
+12/24
+
+
+For next week:
+Add some pizzaz https://growingholistically.com/member-resources-toggle/ try yellow or orange 
+Make the rectangles closer to the text, round the corners
+Center the text?
+No break between the title and the text, center the title, change title color, make the title bolder
+More space between the toggle and the title below it
+Add images to the ones that it would be good for, scorecard, yoga videos, 4 element symbol for coaching
+Center the title member resources
+Get rid of the fyi section in wellness advice 
+Start it with the four element method instead of it in wellness advice
+Make the guided meditations longer
+https://growingholistically.com/freebies-toggle/
+Remove the toggles, just put the text
+Add a image for each of them
+Say intro to 4 element yoga instead
+Rework all of the margins
+For homepage make the elements text closer together
+Make the toggles different colors
+Make the margin space smaller for the yoga section
